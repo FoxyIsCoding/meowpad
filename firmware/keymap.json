@@ -1,0 +1,55 @@
+{
+  "documentation": "\"This file is a QMK Configurator export. You can import this at <https://config.qmk.fm>. It can also be used directly with QMK's source code.\n\nTo setup your QMK environment check out the tutorial: <https://docs.qmk.fm/#/newbs>\n\nYou can convert this file to a keymap.c using this command: `qmk json2c {keymap}`\n\nYou can compile this keymap using this command: `qmk compile {keymap}`\"\n",
+  "notes": "",
+  "version": 1,
+  "keyboard": "themadnoodle/ncc1701kb/v2",
+  "keymap": "keymap",
+  "layout": "LAYOUT_ortho_3x3",
+  "layers": [
+    [
+      "KC_MPRV",
+      "LT(2,KC_MUTE)",
+      "KC_MNXT",
+      "KC_MSTP",
+      "KC_MPLY",
+      "KC_MSEL",
+      "KC_F17",
+      "KC_F18",
+      "KC_F19"
+    ],
+    [
+      "UG_NEXT",
+      "UG_TOGG",
+      "UG_PREV",
+      "UG_VALD",
+      "ANY(RGB_M_P)",
+      "UG_VALU",
+      "ANY(LT(3,RGB_M_SW))",
+      "ANY(RGB_M_B)",
+      "KC_TRNS"
+    ],
+    [
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS"
+    ],
+    [
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS",
+      "KC_TRNS"
+    ]
+  ],
+  "author": ""
+}
