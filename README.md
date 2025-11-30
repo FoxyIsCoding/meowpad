@@ -1,3 +1,16 @@
+# MeowPad :3
+
+![Meowpad](https://img.shields.io/badge/Meowpad-🐾_Silly_Macropad-pink?style=for-the-badge&logo=kitty&logoColor) 
+![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge&logo=opensourceinitiative&logo) ​
+![Status](https://img.shields.io/badge/Status-Prototype-brightgreen?style=for-the-badge&logo=github&logoColor) 
+
+
+Meowpad is a tiny, macropad built around the Seeed XIAO RP2040, focused on simple wiring, easy firmware, and clean aesthetics.​
+It gives you 9 programmable keys, an OLED screen, and RGB accents.
+
+In future with VIA macro editor support :3 
+
+
 # Screenshots
 Overall hackpad:
 <p align="center">
