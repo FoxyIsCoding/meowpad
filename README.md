@@ -10,7 +10,7 @@ It gives you 9 programmable keys, an OLED screen, and RGB accents.
 
 In future with VIA macro editor support :3 
 
-
+Here are the pictures of the PCB and the Case design 
 # Screenshots
 Overall hackpad:
 <p align="center">
